@@ -1,0 +1,350 @@
+---
+import { Image } from 'astro:assets';
+import headshot from '../assets/eric.jpg';
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Eric Zimmerman · Web Developer"
+  description="Eric Zimmerman — web developer at Apple Federal Credit Union with more than eight years of experience building and maintaining accessible federal and enterprise websites."
+>
+  <header class="site">
+    <div class="wrap header-inner">
+      <Image
+        class="avatar"
+        src={headshot}
+        alt="Headshot of Eric Zimmerman"
+        width={136}
+        height={136}
+        densities={[1, 2, 3]}
+        loading="eager"
+      />
+      <div class="header-text">
+        <h1>Eric Zimmerman</h1>
+        <p class="role">Web Developer</p>
+        <ul class="contact" aria-label="Contact details">
+          <li>Alexandria, Virginia</li>
+          <li>
+            <a href="mailto:eric@emzim.com">eric@emzim.com</a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/eric-zimmerman-b2a849bb/" rel="me">
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/1nvdrZim" rel="me">
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p class="summary">
+        Web developer who has spent more than eight years building and maintaining accessible
+        federal and enterprise websites.
+      </p>
+      <ul class="points">
+        <li>
+          Develop and maintain Apple Federal Credit Union's public website using C#, HTML, CSS,
+          JavaScript and JSON, as well as Umbraco Cloud.
+        </li>
+        <li>
+          Led a team of three front-end developers supporting the U.S. Nuclear Regulatory
+          Commission's internal and public websites.
+        </li>
+        <li>
+          Built Splunk dashboards that gave senior management at Verizon a program-level view with
+          drill-down to individual cases in minutes.
+        </li>
+        <li>
+          Used AI-assisted scripting to automate large requests and quality checks, including a
+          crawler that reports broken links across the NRC's public site.
+        </li>
+        <li>Recognized with several awards from NRC and Leidos senior leadership.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Web Developer – Full Stack</h3>
+          <span class="dates">Nov 2026 – Present</span>
+        </div>
+        <p class="org">
+          <strong>Apple Federal Credit Union</strong>
+        </p>
+        <ul class="points">
+          <li>
+            Build, develop and maintain the credit union's public website and its Umbraco Cloud
+            platform in Visual Studio, using C#, JSON, JavaScript, CSS and HTML.
+          </li>
+          <li>Build pages as C# Razor views in code rather than backoffice templates.</li>
+          <li>
+            Keep the site accessible and easy to navigate, and refine its layout and look and feel
+            for user experience and performance.
+          </li>
+          <li>
+            Review project requests, design prototype pages, and set project direction and schedules
+            with the AVP of Web Operations.
+          </li>
+          <li>
+            Publish regular updates to product and service information, surveys, forms and
+            applications.
+          </li>
+          <li>
+            Maintain the front end of the online banking program, and report monthly site usage to
+            Web Operations leadership.
+          </li>
+          <li>Manage source control and deployments with Git and Azure DevOps.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Senior Website Developer Team Leader</h3>
+          <span class="dates">Feb 2022 – Nov 2026</span>
+        </div>
+        <p class="org">
+          <strong>Leidos</strong> · Contractor for the U.S. Nuclear Regulatory Commission (NRC) ·
+          Remote
+        </p>
+        <p class="scope">
+          IT support for the NRC's internal and external websites with the OCIO Web Team, the public
+          site for the Radiation Protection Computer Code Analysis and Maintenance Program, and the
+          secure NRC State Communication Portal.
+        </p>
+        <ul class="points">
+          <li>
+            Led three front-end developers: triaged incoming requests, oversaw daily operations,
+            rolled out new web procedures and standards, and managed projects and deadlines in Jira.
+          </li>
+          <li>
+            Created and maintained pages for every NRC office, giving the public visibility into
+            critical NRC information.
+          </li>
+          <li>Built in HTML and CSS within the Kentico and Drupal content management systems.</li>
+          <li>
+            Guided the public website's migration through weekly user acceptance testing with a
+            focus on UI/UX.
+          </li>
+          <li>
+            Wrote AI-assisted tools for large requests and quality assurance, such as a site-wide
+            broken-link crawler.
+          </li>
+          <li>
+            Coordinated with key personnel and senior leadership, and wrote clear procedures and
+            documentation for the team and client.
+          </li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Full Stack Developer / Data Analyst</h3>
+          <span class="dates">Apr 2021 – Dec 2021</span>
+        </div>
+        <p class="org">
+          <strong>Kelly Mitchell</strong> · Contractor for Verizon · Remote
+        </p>
+        <ul class="points">
+          <li>
+            Lead developer for Splunk dashboards covering all open and completed tasks, giving
+            senior management a program-level view with drill-down to specific cases.
+          </li>
+          <li>
+            Surfaced outliers with heatmaps, box-and-whisker plots, bar and line charts, and
+            detailed drill-down tables.
+          </li>
+          <li>
+            Built web applications to gather and present key data in dynamic, user-friendly
+            interfaces.
+          </li>
+          <li>
+            Wrote SQL queries and Ajax calls to read and update data across multiple applications.
+          </li>
+          <li>
+            Developed responsive interfaces with JavaScript, Flask, jQuery, Bootstrap 4 and Jinja,
+            with Plotly and DataTables for charts and filtering.
+          </li>
+          <li>Collaborated through VS Code and GitLab.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Front End Developer</h3>
+          <span class="dates">Nov 2019 – Apr 2021</span>
+        </div>
+        <p class="org">
+          <strong>Leidos</strong> · Contractor for the U.S. Nuclear Regulatory Commission (NRC) ·
+          Remote
+        </p>
+        <ul class="points">
+          <li>
+            Supported HTML and CSS changes to the NRC's internal and external websites for all
+            offices.
+          </li>
+          <li>
+            Managed external website edits and version control with Visual SourceSafe and
+            Dreamweaver.
+          </li>
+          <li>Used Adobe Photoshop to edit images for the website.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Scientific Web Developer</h3>
+          <span class="dates">Nov 2018 – Oct 2019</span>
+        </div>
+        <p class="org">
+          <strong>Carr Astronautics</strong> · Contractor for the National Oceanic and Atmospheric
+          Administration (NOAA)
+        </p>
+        <ul class="points">
+          <li>
+            Led iterative development of a JavaScript tool that helped senior management negotiate
+            the cost of new satellite sensors, built with Chart.js, Canvas.js and DataTables.
+          </li>
+          <li>
+            The tool loaded JSON data into an interactive client-side page where users adjusted
+            parameters by dragging points on charts for the satellite they selected.
+          </li>
+          <li>
+            Developed web applications for NOAA/NESDIS/STAR leadership in PHP, custom CSS and
+            JavaScript.
+          </li>
+          <li>
+            Built the NOAA Artificial Intelligence Working Group website describing NOAA/STAR's AI
+            projects.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <dl class="skills">
+        <div>
+          <dt>Web development</dt>
+          <dd>
+            <ul class="tags" aria-label="Web development skills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>C#</li>
+              <li>Java</li>
+              <li>Razor</li>
+              <li>.NET</li>
+              <li>Python</li>
+              <li>jQuery</li>
+              <li>Ajax</li>
+              <li>JSON</li>
+              <li>PHP</li>
+              <li>Bootstrap</li>
+              <li>Flask</li>
+              <li>Jinja</li>
+              <li>Responsive design</li>
+              <li>AI-assisted scripting</li>
+              <li>Web crawler automation</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Accessibility &amp; content management</dt>
+          <dd>
+            <ul class="tags" aria-label="Accessibility and content management skills">
+              <li>Section 508</li>
+              <li>UI/UX</li>
+              <li>Umbraco</li>
+              <li>Kentico</li>
+              <li>Drupal</li>
+              <li>Website migration</li>
+              <li>User acceptance testing</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Dashboards &amp; data visualization</dt>
+          <dd>
+            <ul class="tags" aria-label="Dashboard and data visualization skills">
+              <li>Splunk</li>
+              <li>Tableau</li>
+              <li>Power BI (certified Data Analyst)</li>
+              <li>Chart.js</li>
+              <li>Plotly.js</li>
+              <li>Canvas.js</li>
+              <li>DataTables</li>
+              <li>Pandas</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>Relational databases</li>
+              <li>Outlier analysis</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>DevOps &amp; tools</dt>
+          <dd>
+            <ul class="tags" aria-label="DevOps and tools">
+              <li>Git</li>
+              <li>Azure DevOps</li>
+              <li>GitLab</li>
+              <li>Jira</li>
+              <li>Confluence</li>
+              <li>Visual Studio</li>
+              <li>VS Code</li>
+              <li>Version control</li>
+              <li>Photoshop</li>
+              <li>Dreamweaver</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Leadership &amp; systems</dt>
+          <dd>
+            <ul class="tags" aria-label="Leadership and systems skills">
+              <li>Team leadership</li>
+              <li>Project management</li>
+              <li>Quality assurance</li>
+              <li>Documentation</li>
+              <li>Windows</li>
+              <li>Linux</li>
+              <li>Virtual machines</li>
+              <li>Federal IT environments</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <div class="edu">
+        <h3>M.S., Computer Science</h3>
+        <p class="org">
+          <strong>George Mason University</strong> · Fairfax, VA · In progress, expected Spring 2030
+        </p>
+      </div>
+      <div class="edu">
+        <h3>B.S., Meteorology</h3>
+        <p class="org">
+          <strong>Virginia Tech</strong> · Blacksburg, VA · Minors in Geography and Leadership &amp;
+          Management
+        </p>
+        <ul class="points">
+          <li>Commandant's List (eight semesters) and Dean's List (two semesters).</li>
+          <li>Virginia Tech Corps of Cadets: selected by peers to serve as Squad Leader.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</Base>
