@@ -13,6 +13,8 @@ personal details or internal network information.
 | 4 | Project tracking | Jira, Kanban, project key `EMZ`. |
 | 5 | Projects section | Not in the first version. Start basic and grow over time. |
 | 7 | Analytics | None. |
+| 8 | Design | Keep the current look with no changes for now. Eric will research ideas over time. |
+| 9 | Launch date | None. This is a fun project. |
 
 ## Still open
 
@@ -21,5 +23,3 @@ personal details or internal network information.
 | 1 | Static site generator | Astro |
 | 2 | License | Keep MIT for the code; reserve rights on written content and photos |
 | 6 | Blog | Leave it out of the first version and add it later |
-| 8 | Design | Keep the current look, follow the visitor's light or dark setting, add a manual toggle |
-| 9 | Launch date | No fixed date |
